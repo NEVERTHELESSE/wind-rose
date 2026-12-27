@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Roboto";
+  src: url("/fonts/roboto.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "grenze";
+  src: url("/fonts/grenze.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "bebas";
+  src: url("/fonts/bebas.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+* {
+  font-family: roboto;
+}
+
+h1 {
+  font-family: sans-serif;
+  font-family: bebas;
+  text-shadow:
+    0 1px 0 rgba(65, 63, 63, 0.397),
+    0 2px 0 rgba(65, 63, 63, 0.397),
+    0 3px 0 rgba(65, 63, 63, 0.397),
+    0 4px 0 rgba(65, 63, 63, 0.397),
+    0 5px 0 rgba(65, 63, 63, 0.397),
+    0 6px 0 rgba(65, 63, 63, 0.397),
+    0 7px 0 rgba(65, 63, 63, 0.397),
+    0 7px 0 rgba(65, 63, 63, 0.397),
+    1px 5px 10px rgba(16, 16, 16, 0.3),
+    1px 20px 20px rgba(16, 16, 16, 0.3),
+    1px 25px 40px rgba(16, 16, 16, 0.3),
+    1px 30px 80px rgba(16, 16, 16, 0.3);
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.shadows {
+  box-shadow:
+    0 1px 1px 1px rgba(107, 106, 106, 0.61),
+    0 -1px 1px 1px rgba(107, 106, 106, 0.61);
+}
+
+@utility flex-center {
+  @apply flex justify-center items-center;
+}
+
+/* h1 {
+  letter-spacing: -25px;
+} */
+
+h4 {
+  background: transparent;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1px;
+  font-family: bebas;
+}
+
+h3 {
+  font-family: bebas;
+  font-weight: bolder;
+}
+
+.gear {
+  filter: hue-rotate(120deg);
+  rotate: 230deg;
+}
+
+.glow {
+  background: rgba(92, 91, 91, 0.377);
+  backdrop-filter: blur(10px);
+}
+button {
+  cursor: pointer;
+}
+p {
+  font-family: sans-serif;
+}
+
+.animate-image {
+  animation: move 1s linear;
+}
+
+@keyframes move {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.flow {
+  box-shadow: 0 0px 10px 3px rgba(37, 37, 37, 0.185);
+}
+
+.box-first:hover::before {
+  content: "";
+  height: 100%;
+  background: yellow;
+  position: absolute;
+  width: 100%;
+  border-radius: 1rem;
+  animation: wide 0.5s linear;
+}
+
+@keyframes wide {
+  from {
+    transform: translateY(100%);
+    width: 0;
+  }
+  to {
+    width: 100%;
+    transform: translateY(0%);
+  }
+}
+
+body {
+  overflow-x: hidden;
+  /* cursor: url("/images/icon.png"), auto; */
+}

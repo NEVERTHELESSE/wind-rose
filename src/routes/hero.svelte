@@ -1,4 +1,5 @@
 <script lang="ts">
+  export const ssr = false;
   import gsap from "gsap";
   import { ScrollTrigger } from "gsap/ScrollTrigger";
   import BikeInfo from "./bikeInfo.svelte";
@@ -9,9 +10,9 @@
   }
   const options = ["dodgerblue", "yellow", "green"];
   let container: any;
-  const mm = gsap.matchMedia();
 
   onMount(() => {
+    const mm = gsap.matchMedia();
     gsap.registerPlugin(ScrollTrigger);
     const ctx = gsap.context(() => {
       mm.add("(min-width: 767px)", () => {

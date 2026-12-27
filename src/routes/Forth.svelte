@@ -1,13 +1,14 @@
 <script lang="ts">
-  export const ssr = false;
   import { onMount } from "svelte";
-  import gsap from "gsap";
-  import { ScrollTrigger } from "gsap/ScrollTrigger";
+  // import gsap from "gsap";
+  // import { ScrollTrigger } from "gsap/ScrollTrigger";
 
   let video: any;
   let section: any;
 
-  onMount(() => {
+  onMount(async () => {
+    const { default: gsap } = await import("gsap");
+    const { ScrollTrigger } = await import("gsap/ScrollTrigger");
     gsap.registerPlugin(ScrollTrigger);
     let tween: any;
 

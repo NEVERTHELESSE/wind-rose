@@ -1,7 +1,5 @@
 <script lang="ts">
   export const ssr = false;
-  import gsap from "gsap";
-  import { ScrollTrigger } from "gsap/ScrollTrigger";
   import BikeInfo from "./bikeInfo.svelte";
   import { onMount } from "svelte";
   let active = $state("dodgerblue");
@@ -11,7 +9,10 @@
   const options = ["dodgerblue", "yellow", "green"];
   let container: any;
 
-  onMount(() => {
+  onMount(async () => {
+    const { default: gsap } = await import("gsap");
+    const { ScrollTrigger } = await import("gsap/ScrollTrigger");
+
     const mm = gsap.matchMedia();
     gsap.registerPlugin(ScrollTrigger);
     const ctx = gsap.context(() => {

@@ -1,6 +1,6 @@
 <script>
-  import Fifth from "./Fifth.svelte";
-  import Forth from "./Forth.svelte";
+  // import Fifth from "./Fifth.svelte";
+  // import Forth from "./Forth.svelte";
   // import Hero from "./hero.svelte";
   import Second from "./Second.svelte";
   import Third from "./Third.svelte";
@@ -12,6 +12,6 @@
 
   <!-- <Hero /> -->
   <Third />
-  <Forth />
-  <Fifth />
+  <!-- <Forth /> -->
+  <!-- <Fifth /> -->
 </main>

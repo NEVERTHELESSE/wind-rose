@@ -8,7 +8,6 @@
 
   onMount(() => {
     gsap.registerPlugin(ScrollTrigger);
-
     let tween: any;
 
     const setupAnimation = () => {

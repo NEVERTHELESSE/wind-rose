@@ -4,7 +4,6 @@
   import BikeInfo from "./bikeInfo.svelte";
   import { onMount } from "svelte";
   let active = $state("dodgerblue");
-  gsap.registerPlugin(ScrollTrigger);
   function updateColor(color: string) {
     active = color;
   }
@@ -13,6 +12,7 @@
   const mm = gsap.matchMedia();
 
   onMount(() => {
+    gsap.registerPlugin(ScrollTrigger);
     const ctx = gsap.context(() => {
       mm.add("(min-width: 767px)", () => {
         gsap.to(".bike", {

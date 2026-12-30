@@ -3,6 +3,7 @@
   import Forth from "./Forth.svelte";
   import Hero from "./hero.svelte";
   import Second from "./Second.svelte";
+  import Sixth from "./Sixth.svelte";
   import Third from "./Third.svelte";
 </script>
 
@@ -12,6 +13,7 @@
   <Second />
 
   <Third />
-  <Forth />
+  <!-- <Forth /> -->
   <!-- <Fifth /> -->
+  <Sixth />
 </main>

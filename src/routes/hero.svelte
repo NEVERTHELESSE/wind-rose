@@ -2,6 +2,7 @@
   export const ssr = false;
   import BikeInfo from "./bikeInfo.svelte";
   import { onMount } from "svelte";
+  import Header from "./Header.svelte";
   let active = $state("dodgerblue");
   function updateColor(color: string) {
     active = color;
@@ -51,23 +52,7 @@
   class="w-screen relative h-screen bg-blue-500 p-2 sm:p-6 text-white box-second"
   style:background-color={active}
 >
-  <header class="flex justify-between items-center">
-    <div
-      class="bg-gray-400 p-1 sm:p-3 w-max rounded-full text-white sm:font-bold shadows"
-    >
-      LANDING PAGE
-    </div>
-    <div class="flex sm:w-100 justify-around">
-      <a href="#bikes"> Bikes </a>
-      <a href="#bikes" class="mx-2"> Spec </a>
-      <a href="#bikes"> Find your size </a>
-    </div>
-    <div
-      class="bg-white text-black px-2 py-1 sm:py-3 sm:px-6 w-max rounded-full font-bold shadows"
-    >
-      Garage
-    </div>
-  </header>
+  <Header />
 
   <div
     class="absolute h-[90%] items-center flex justify-between flex-col py-40"
@@ -95,7 +80,7 @@
     >
       SANTA-CRUZ
     </h1>
-    <div class="absolute w-100 sm:w-150 lg:w-250 z-200">
+    <div class="absolute w-100 sm:w-150 lg:w-250 z-50">
       {#key options.find((r) => r === active)}
         <img
           src={`/images/santa${active}.png`}

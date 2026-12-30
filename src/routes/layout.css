@@ -112,16 +112,17 @@ p {
   background: yellow;
   position: absolute;
   width: 100%;
-  border-radius: 1rem;
-  animation: wide 0.5s linear;
+  animation: wide 0.3s linear;
 }
 
 @keyframes wide {
   from {
     transform: translateY(100%);
+    border-radius: 0;
     width: 0;
   }
   to {
+    border-radius: 1rem;
     width: 100%;
     transform: translateY(0%);
   }
@@ -130,4 +131,31 @@ p {
 body {
   overflow-x: hidden;
   /* cursor: url("/images/icon.png"), auto; */
+}
+
+:root {
+  --primary: 250 66% 61%;
+}
+
+@property --angle {
+  syntax: "<angle";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.btn {
+  position: relative;
+}
+.btn::before {
+  content: "";
+  width: inherit;
+  height: inherit;
+  border-radius: inherit;
+  position: absolute;
+  /* background-color: orange; */
+  background: radial-gradient(orange, blue);
+}
+
+header {
+  backdrop-filter: blur(30px);
 }
